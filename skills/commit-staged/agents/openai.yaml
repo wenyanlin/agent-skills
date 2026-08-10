@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Staged Changes"
+  short_description: "Commit only changes already staged in Git"
+  default_prompt: "Use $commit-staged to commit my currently staged changes with an English Conventional Commit message."
